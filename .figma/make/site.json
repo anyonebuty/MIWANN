@@ -1,0 +1,10 @@
+{
+  "description": "A bootstrapped web app for its intended users, with verified deployment and preview setup for reliable publishing and review.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
